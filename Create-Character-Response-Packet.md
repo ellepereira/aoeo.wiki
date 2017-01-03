@@ -4,6 +4,7 @@ Create character response from https://github.com/luciano7/aoeo/wiki/Packet-Type
 |----|----|-----------|
 |Unknown 1|8 bytes|Unknown.|
 
+```
 struct __unaligned __declspec(align(1)) BRequestCreateNewCharacter
 {
   _BYTE field_0[4];
@@ -32,3 +33,4 @@ struct __unaligned __declspec(align(1)) BRequestCreateNewCharacter
   int characterStringData;
   char field_48;
 };
+```
